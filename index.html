@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>زانکۆیا پۆلیتەکنیکیا دهۆک</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+  <div class="dpu-header">
+    <img src="https://images.squarespace-cdn.com/content/v1/5be96f9bf2e2229be1db136b/069d27a1-583b-4899-ad10-e71a4fca1b39/IMG_9713.png" class="dpu-logo" alt="DPU Logo">
+    <div class="dpu-title">
+      <h2>زانکۆیا پۆلیتەکنیکیا دهۆک</h2>
+      <p>گرۆپێ پەیمانگەهێ 🏫</p>
+    </div>
+  </div>
+
+  <div id="mainScreen">
+    <div class="input-section">
+      <input type="text" id="categoryInput" placeholder="ناڤێ ماددەی یان وانەیێ بنڤێسه... (نموونە: پرۆگرامسازی)">
+      <button onclick="addCategory()">زێدەکرن</button>
+    </div>
+    <ul id="categoryList"></ul>
+  </div>
+
+  <div id="detailsScreen" style="display: none;">
+    <div class="header-section">
+      <button onclick="goBack()" class="back-btn">⬅️ زڤڕین</button>
+      <h3 id="detailsTitle">ناڤێ وانەیێ</h3>
+    </div>
+    
+    <div class="notepad-section">
+      <label>📝 کورتکرن و تێبینیێن وانەیێ:</label>
+      <textarea id="notepadText" rows="6" placeholder="تێبینیێن گرنگ یێن مامۆستای..."></textarea>
+      <button onclick="saveContent()" class="save-btn">پاشکەوتکرنا تێبینیان 💾</button>
+    </div>
+    
+    <hr class="divider">
+
+    <div class="link-section">
+      <label>🔗 مەلزەمە و سەرچاوە (PDF / Drive):</label>
+      <div class="link-inputs">
+        <input type="text" id="linkNameInput" placeholder="ناڤێ لینکی...">
+        <input type="text" id="linkUrlInput" placeholder="لینکێ فایلا درایڤێ...">
+      </div>
+      <button onclick="addLink()" class="add-link-btn">زێدەکرنا لینکی ➕</button>
+      <ul id="linkList"></ul>
+    </div>
+  </div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
